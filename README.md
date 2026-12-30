@@ -259,6 +259,22 @@ The goal is to build a useful knowledge base for learning, revision, hands-on pr
 
 If you find these notes useful, feel free to explore the repository and use them for your learning and revision.
 
+---
+
+## 🤝 Connect With Me
+
+Hi! I'm **Md Abdulla Ahmed**.
+
+Thank you for visiting my repository! If you have any questions, suggestions, collaboration opportunities, or would like to discuss Cloud Computing, AWS, Azure, or DevOps, feel free to connect with me.
+
+- 👤 **Name:** Md Abdulla Ahmed
+- 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/md-abdulla-ahmed/)
+- 📧 **Email:** [abubakar61853@gmail.com](mailto:abubakar61853@gmail.com)
+
+I'm always happy to connect, learn new technologies, share knowledge, and collaborate with fellow technology enthusiasts.
+
+**Let's Learn, Connect, and Grow Together! 🚀**
+
 **Happy Learning! 🚀**
 
 **Keep Learning | Keep Practicing | Keep Growing**
