@@ -18,8 +18,7 @@ This repository contains notes and learning resources covering the following top
 
 Learn AWS cloud services, their concepts, architecture, and practical applications.
 
-Topics include:
-
+**Topics include:**
 - AWS Fundamentals
 - Amazon EC2
 - AWS IAM
@@ -29,28 +28,26 @@ Topics include:
 - Cloud Computing Concepts
 - AWS Service Fundamentals
 
-Folder: `AWS-Notes/`
+**Folder:** `AWS-Notes/`
 
 ### 🔷 2. Microsoft Azure
 
 Azure learning materials covering cloud fundamentals, Azure services, and comparisons between AWS and Azure.
 
-Topics include:
-
+**Topics include:**
 - Microsoft Azure Fundamentals
 - AWS to Azure Service Mapping
 - Azure Cloud Concepts
 - Azure Terminology
 - Cloud Service Comparisons
 
-Folder: `Azure-Notes/`
+**Folder:** `Azure-Notes/`
 
 ### 🛠️ 3. DevOps
 
 Complete DevOps learning notes covering important tools, technologies, and concepts used in modern software development and deployment.
 
-Topics include:
-
+**Topics include:**
 - Git and GitHub
 - Docker
 - Jenkins
@@ -60,14 +57,13 @@ Topics include:
 - CI/CD Concepts
 - DevOps Workflows
 
-Folder: `DevOps-Notes/`
+**Folder:** `DevOps-Notes/`
 
 ### 🐧 4. Linux Administration
 
 Linux notes covering fundamental to intermediate administration concepts.
 
-Topics include:
-
+**Topics include:**
 - Linux Fundamentals
 - Linux Architecture
 - File System Hierarchy
@@ -77,7 +73,7 @@ Topics include:
 - Linux Administration
 - Practical Commands and Troubleshooting
 
-Folders:
+**Folders:**
 - `Linux-Notes/`
 - `Linux.md`
 
@@ -85,8 +81,7 @@ Folders:
 
 Hands-on Kubernetes learning materials covering setup, configuration, and practical concepts.
 
-Topics include:
-
+**Topics include:**
 - Kubernetes Fundamentals
 - Kubernetes Architecture
 - Cluster Components
@@ -94,7 +89,7 @@ Topics include:
 - Kubernetes Hands-on Practicals
 - Storage Concepts
 
-Files:
+**Files:**
 - `Kubernetes_Practicals_Prashant.md`
 - `DevOps-Notes/Kubernetes.md`
 - `DevOps-Notes/Kubernetes-Important-Notes.md`
@@ -103,8 +98,7 @@ Files:
 
 Technical interview preparation materials to strengthen conceptual understanding and improve interview performance.
 
-Topics include:
-
+**Topics include:**
 - Cloud Computing Interview Questions
 - AWS Interview Preparation
 - DevOps Interview Questions
@@ -113,14 +107,13 @@ Topics include:
 - Practical Understanding
 - Interview Revision
 
-File: `Cloud_DevOps_Technical_Interview.md`
+**File:** `Cloud_DevOps_Technical_Interview.md`
 
 ### 🗣️ 7. English Communication & Speaking Practice
 
 Learning resources to improve English communication, vocabulary, and speaking confidence.
 
-Topics include:
-
+**Topics include:**
 - Daily English Sentences
 - English Speaking Practice
 - English Vocabulary
@@ -128,10 +121,9 @@ Topics include:
 - Interview Communication
 - 20-Day English Communication Learning Plan
 
-Folder: `English/`
+**Folder:** `English/`
 
-Additional file:
-- `Cloud_DevOps__English_Communication_20_Day.md`
+**Additional file:** `Cloud_DevOps__English_Communication_20_Day.md`
 
 ---
 
@@ -259,6 +251,12 @@ The goal is to build a useful knowledge base for learning, revision, hands-on pr
 
 If you find these notes useful, feel free to explore the repository and use them for your learning and revision.
 
+Your suggestions, feedback, and contributions are always welcome!
+
+**Happy Learning! 🚀**
+
+**Keep Learning | Keep Practicing | Keep Growing**
+
 ---
 
 ## 🤝 Connect With Me
@@ -274,7 +272,3 @@ Thank you for visiting my repository! If you have any questions, suggestions, co
 I'm always happy to connect, learn new technologies, share knowledge, and collaborate with fellow technology enthusiasts.
 
 **Let's Learn, Connect, and Grow Together! 🚀**
-
-**Happy Learning! 🚀**
-
-**Keep Learning | Keep Practicing | Keep Growing**
